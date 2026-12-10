@@ -32,7 +32,7 @@ def get_jobs(
         description="Case-insensitive substring match against job title",
     ),
     fresher_only: bool = Query(
-        default=False,
+        default=True,
         description="Only include fresher-friendly jobs (0-1 years experience)",
     ),
     fuzzy: bool = Query(
